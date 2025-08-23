@@ -65,7 +65,7 @@ function Dashboard() {
     formData.append("pdfFile", selectedFile);
 
     try {
-      const response = await fetch("http://localhost:8000/uploads", {
+      const response = await fetch(`${process.env.REACT_APP_API_URL}/uploads`, {
         method: "POST",
         body: formData,
       });
