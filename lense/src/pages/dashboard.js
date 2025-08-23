@@ -108,7 +108,7 @@ function Dashboard() {
   return (
     <div className="dashboard">
       <h1>Lense</h1>
-      <h2>bring life to those boring review sheets</h2>
+      <h2>Bring LIFE to those boring review sheets</h2>
       <button className="logout" onClick={handleLogout}>Logout</button>
 
       <p>Disclaimer: lense extracts topics on a pdf when detecting ordered bullet points "Ex: 1. topic" soon Lense will be able to read all kinds of review sheets but for now please make sure your review sheets are in the right format</p>
