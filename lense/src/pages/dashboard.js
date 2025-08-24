@@ -107,7 +107,7 @@ function Dashboard() {
   // ---------- Render ----------
   return (
     <div className="dashboard">
-      <h1>Lense</h1>
+      <img className="lenseimg" alt="" src="lensereview.png"></img>
       <h2>Bring LIFE to those boring review sheets</h2>
       <button className="logout" onClick={handleLogout}>Logout</button>
 

@@ -20,6 +20,7 @@ function SignUp() {
 
   return (
     <div className="signin-container">
+      <img className="signinimg" alt="" src="lensereview.png"></img>
       <h2>Create Your Account</h2>
       <h3>Sign Up</h3>
       <input 
